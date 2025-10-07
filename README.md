@@ -11,8 +11,6 @@ Clean and friendly web interface
 
 Powered by TensorFlow, Keras, and Streamlit Cloud
 
-🎬 Demo
-![Demo](Just sketch, click Predict, and see the magic!*
 
 🕹️ How to Use
 Draw a digit on the black canvas using your mouse or finger
@@ -27,6 +25,7 @@ Instantly see the predicted digit appear!
 Streamlit 🎈
 TensorFlow & Keras 🔬
 MNIST Digit Dataset 🗃️
+
 🤝 Contributions
 Open to feedback, bug reports, and contributions!
 Feel free to fork, star ⭐, and share!
